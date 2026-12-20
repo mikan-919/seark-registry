@@ -1,0 +1,10 @@
+pack_id = "seark"
+hf_repo = "mikan-919/seark-packs"
+hf_prefix = "seark"
+hf_rev = "c425d0ac7e37cedfef62447ddf1d10751280a0e5"
+source_license = "MIT OR Apache-2.0"
+mode = "full_text"
+base_file = "base.srk"
+base_blake3 = "ad8d0fe204c6e84baa25a582e447ad55b0925779adc575489b946864671c6103"
+scope_tags = ["seark"]
+ecosystem_bindings = ["cargo:seark-core", "cargo:seark-io", "cargo:seark-cli"]

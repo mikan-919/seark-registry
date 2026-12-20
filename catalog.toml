@@ -1,0 +1,17 @@
+# seark official signed pack catalog (Spec v0.2 Section 5.1)
+catalog_epoch = 1
+registry_name = "seark-registry"
+
+[[packs]]
+id = "rust-std"
+manifest = "packs/rust-std.toml"
+latest_rev = "c425d0ac7e37cedfef62447ddf1d10751280a0e5"
+channel = "stable"
+description = "Official Rust Standard Library (std) rustdoc reference (63,363 full_text chunks)"
+
+[[packs]]
+id = "seark"
+manifest = "packs/seark.toml"
+latest_rev = "c425d0ac7e37cedfef62447ddf1d10751280a0e5"
+channel = "stable"
+description = "seark workspace crate documentation (seark-core, seark-io, seark-mmap, seark-simd, seark-cli)"
