@@ -1,17 +1,17 @@
 # seark official signed pack catalog (Spec v0.2 Section 5.1)
-catalog_epoch = 2
+catalog_epoch = 3
 registry_name = "seark-registry"
 
 [[packs]]
 id = "rust-std"
 manifest = "packs/rust-std.toml"
-latest_rev = "086f899f079e88249f330278cc01dd48f7c2a2f5"
+latest_rev = "0abba3a87dec4b1b0ed66a68c67288ad54e270fa"
 channel = "stable"
 description = "Official Rust Standard Library (std) rustdoc reference (63,363 full_text chunks, Katakana<->ASCII phonetic index)"
 
 [[packs]]
 id = "seark"
 manifest = "packs/seark.toml"
-latest_rev = "086f899f079e88249f330278cc01dd48f7c2a2f5"
+latest_rev = "0abba3a87dec4b1b0ed66a68c67288ad54e270fa"
 channel = "stable"
-description = "seark v0.2.0 workspace crate documentation (2,666 full_text chunks, Katakana<->ASCII phonetic index)"
+description = "seark v0.3.0 workspace crate documentation (2,988 full_text chunks, L0 working memory + Katakana<->ASCII phonetic index)"
