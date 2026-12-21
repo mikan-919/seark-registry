@@ -1,10 +1,10 @@
 pack_id = "rust-std"
 hf_repo = "mikan-919/seark-packs"
 hf_prefix = "rust-std"
-hf_rev = "0abba3a87dec4b1b0ed66a68c67288ad54e270fa"
+hf_rev = "9be64d9e971d69f9c0e2458e700e72692770d0cf"
 source_license = "MIT OR Apache-2.0"
 mode = "full_text"
 base_file = "base.srk"
-base_blake3 = "51fe4c8782bd99089776af326e85355039ceee7565a5a276be8976467d451518"
+base_blake3 = "5021f9662fda5e628e05f4b657d76aa0c25b2959dde55b20cba184856f9e4ed1"
 scope_tags = ["rust-std"]
 ecosystem_bindings = ["cargo:std"]

@@ -1,17 +1,17 @@
 # seark official signed pack catalog (Spec v0.2 Section 5.1)
-catalog_epoch = 5
+catalog_epoch = 6
 registry_name = "seark-registry"
 
 [[packs]]
 id = "rust-std"
 manifest = "packs/rust-std.toml"
-latest_rev = "0abba3a87dec4b1b0ed66a68c67288ad54e270fa"
+latest_rev = "9be64d9e971d69f9c0e2458e700e72692770d0cf"
 channel = "stable"
-description = "Official Rust Standard Library (std) rustdoc reference (63,363 full_text chunks, Katakana<->ASCII phonetic index)"
+description = "Official Rust Standard Library (std) rustdoc reference (63,363 full_text chunks, Impact-Quantized BM25F/BM25+ + Katakana<->ASCII phonetic index)"
 
 [[packs]]
 id = "seark"
 manifest = "packs/seark.toml"
-latest_rev = "df48bcbaf8d654c3b9d7545649d02dcb481876fb"
+latest_rev = "9be64d9e971d69f9c0e2458e700e72692770d0cf"
 channel = "stable"
-description = "seark v0.5.0 workspace crate documentation (3736 full_text chunks, 4-Tier L0/Worktree-LSM/Ref-Pack/L2-JSON-RRF + Kani P1-P10)"
+description = "seark v0.6.0 workspace crate documentation (3,842 full_text chunks, Zero-Copy BMW + Impact-BM25F/BM25+ + 4-Tier Grounding + Kani P1-P11)"
